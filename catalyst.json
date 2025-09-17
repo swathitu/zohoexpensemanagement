@@ -1,0 +1,14 @@
+{
+  "functions": {
+    "targets": [
+      "ex_userdata_function",
+      "ex_location_data_function"
+    ],
+    "ignore": [],
+    "source": "functions"
+  },
+  "client": {
+    "source": "ex-app",
+    "plugin": "zcatalyst-cli-plugin-react"
+  }
+}

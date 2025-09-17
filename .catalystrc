@@ -1,0 +1,30 @@
+{
+  "defaults": {
+    "project": 1,
+    "env": 1
+  },
+  "actives": {
+    "project": 1,
+    "env": 1
+  },
+  "projects": [
+    {
+      "idx": 1,
+      "id": "21513000000010102",
+      "name": "Expense-Management",
+      "domain": {
+        "id": "50033136514",
+        "name": "expense-management-60046787871.development"
+      },
+      "timezone": "Asia/Kolkata",
+      "env": [
+        {
+          "idx": 1,
+          "id": "60046787871",
+          "name": "Development",
+          "type": 3
+        }
+      ]
+    }
+  ]
+}
